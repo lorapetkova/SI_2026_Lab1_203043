@@ -1,3 +1,6 @@
+* 4604ffd Add fork contribution
+* 8f3a195 Count books by genre
+* 5c399bb Final commit
 *   d59b8b0 Merge branch 'feature-borrow-book'
 |\  
 | *   e4cd1e9 Merge branch 'master' into feature-borrow-book
